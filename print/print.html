@@ -54,7 +54,7 @@
     }
     .nav-contact:hover { background:var(--green); color:white; }
     .menu-toggle { display:none; border:0; background:none; color:var(--ink); font-size:25px; cursor:pointer; }
-
+ 
     .hero { padding:112px 0 104px; position:relative; overflow:hidden; }
     .hero:after {
       content:""; position:absolute; width:560px; height:560px; border:1px solid #dfe2d9;
@@ -84,12 +84,12 @@
     .text-link { font-size:13px; color:var(--ink); text-decoration:none; border-bottom:1px solid #aeb3a8; padding:8px 0; }
     .text-link:hover { border-color:var(--green); color:var(--green); }
     .arrow { font-size:18px; line-height:1; }
-
+ 
     .intro-strip { border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
     .intro-grid { display:grid; grid-template-columns:1fr 2fr; gap:60px; padding:28px 0; align-items:center; }
     .intro-label { color:var(--green); text-transform:uppercase; letter-spacing:.14em; font-size:10px; font-weight:700; }
     .intro-grid p { color:#686c64; font-size:14px; line-height:1.75; max-width:690px; margin:0; }
-
+ 
     section.content-section { padding:112px 0; }
     .section-top { display:grid; grid-template-columns:1fr 1.2fr; gap:70px; margin-bottom:58px; align-items:start; }
     .section-index { color:var(--green); font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; }
@@ -104,7 +104,7 @@
     .service h3 { font:600 20px var(--display); letter-spacing:-.04em; margin:0; }
     .service p { color:#73776e; font-size:13px; line-height:1.7; margin:0; max-width:430px; }
     .service-arrow { color:var(--green); font-size:20px; }
-
+ 
     .approach { background:var(--green-dark); color:#f5f4ef; }
     .approach .section-index { color:#c3d0c3; }
     .approach .section-lead { color:#d0d5ce; }
@@ -115,7 +115,7 @@
     .step-no { font:italic 24px var(--serif); color:#bdcbbd; margin-bottom:38px; }
     .step h3 { font:600 19px var(--display); letter-spacing:-.035em; margin-bottom:12px; }
     .step p { color:#cbd1c9; font-size:13px; line-height:1.8; max-width:290px; margin:0; }
-
+ 
     .statement { padding:120px 0; }
     .statement-inner { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
     .statement blockquote {
@@ -124,7 +124,7 @@
     .statement blockquote em { color:var(--green); }
     .statement-copy { color:#686c64; font-size:15px; line-height:1.9; max-width:470px; }
     .statement-copy p { margin-bottom:18px; }
-
+ 
     .contact { background:#e9eae3; padding:105px 0; }
     .contact-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:90px; }
     .contact h2 { max-width:560px; margin-bottom:25px; }
@@ -135,14 +135,14 @@
     .contact-row a { font-size:14px; text-decoration:none; }
     .contact-row a:hover { color:var(--green); }
     .contact-cta { margin-top:30px; }
-
+ 
     footer { padding:28px 0; background:var(--paper); }
     .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
     .footer-note { color:#858980; font-size:11px; }
     .footer-links { display:flex; gap:22px; flex-wrap:wrap; }
     .footer-links a { color:#696e65; font-size:11px; text-decoration:none; }
     .footer-links a:hover { color:var(--green); }
-
+ 
     .reveal { opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
     .reveal.visible { opacity:1; transform:none; }
     @media (prefers-reduced-motion: reduce) {
@@ -181,7 +181,7 @@
       .contact-row { align-items:flex-start; flex-direction:column; gap:8px; }
       .footer-inner { align-items:flex-start; flex-direction:column; }
     }
-
+ 
     .switch{display:flex;border:1px solid var(--line);margin-right:auto;font:600 12px var(--display)}
     .switch a{text-decoration:none;padding:8px 13px}
     .switch a[aria-current]{background:var(--ink);color:var(--white)}
@@ -191,7 +191,7 @@
     .footer-note{color:#656960}
     @media(max-width:960px){.nav-contact{display:none}.nav{gap:16px}.nav-links{gap:20px}}
     @media(max-width:760px){.menu-toggle{padding:4px}}
-    @media(max-width:370px){.nav{gap:8px}.brand-mark{display:none}.switch a{padding:8px}}
+    @media(max-width:370px){.nav{gap:8px}.wrap.nav{width:calc(100% - 20px)}.brand{gap:6px}.switch a{padding:8px 6px}.menu-toggle{padding:0}}
   
     .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:30;background:var(--white);padding:10px}
     .p-hero{display:grid;grid-template-columns:1.6fr 1fr;gap:70px;align-items:end;padding:104px 0 96px}
@@ -211,12 +211,16 @@
     .contact-row span,.section-lead,.contact-intro{color:#5e625a}
     @media(max-width:760px){.p-hero{grid-template-columns:1fr;gap:48px;padding:72px 0}.uses,.mats{grid-template-columns:1fr;gap:0}.mats{gap:36px}}
   </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2034%2034%22%3E%3Crect%20width%3D%2234%22%20height%3D%2234%22%20fill%3D%22%23f4f3ef%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22%23526b59%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2217%22%20y%3D%2223%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2218%22%20fill%3D%22%23526b59%22%3Es.%3C/text%3E%3C/svg%3E">
 </head>
 <body>
   <a class="skip" href="#tresc">Przejdź do treści</a>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="print.html" aria-label="SIRK Print, góra strony"><span class="brand-mark">s.</span><span class="brand-name">sirk<span> print</span></span></a>
+      <a class="brand" href="index.html" aria-label="sirk.cloud, strona główna">
+        <span class="brand-mark">s.</span>
+        <span class="brand-name">sirk<span>.cloud</span></span>
+      </a>
       <nav class="switch" aria-label="Obszar działalności"><a href="index.html">IT</a><a href="print.html" aria-current="page">Print</a></nav>
       <nav class="nav-links" id="navLinks" aria-label="Główna nawigacja">
         <a href="#zastosowania">Zastosowania</a>
@@ -290,10 +294,12 @@
       </div>
     </section>
   </main>
-
+ 
   <footer>
     <div class="wrap footer-inner">
-      <a class="brand" href="print.html" aria-label="SIRK Print, góra strony"><span class="brand-mark">s.</span><span class="brand-name">sirk<span> print</span></span></a>
+      <a class="brand" href="index.html" aria-label="sirk.cloud, strona główna">
+        <span class="brand-mark">s.</span><span class="brand-name">sirk<span>.cloud</span></span>
+      </a>
       <div class="footer-note">© <span id="year"></span> SIRK Print. Wszelkie prawa zastrzeżone.</div>
       <div class="footer-links"><a href="index.html">SIRK IT</a>
         <a href="mailto:kjankowski@sirk.cloud">Kontakt</a>
@@ -301,10 +307,10 @@
       </div>
     </div>
   </footer>
-
+ 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-
+ 
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
     menuToggle.addEventListener("click", () => {
@@ -319,7 +325,8 @@
         menuToggle.textContent = "☰";
       });
     });
-
+ 
   </script>
 </body>
 </html>
+ 
