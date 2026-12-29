@@ -195,6 +195,12 @@
     .logo{display:block;width:174px;height:22px;overflow:hidden}
     .logo img{display:block;width:220.3px;max-width:none;height:auto;margin:-15.1px 0 0 -23.1px;filter:brightness(0)}
     @media(max-width:370px){.logo{width:139px;height:17.6px}.logo img{width:176px;margin:-12px 0 0 -18.5px}}
+    .switch{gap:6px;border:0;padding:0;font:700 15px var(--display)}
+    .switch a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:999px;border:2px solid;color:#354b3c;background:#e2eade}
+    .switch a+a{color:#a3430f;background:#fbe8dc}
+    .switch a[aria-current]{background:#526b59;border-color:#526b59;color:#fff}
+    .switch a+a[aria-current]{background:#b84e17;border-color:#b84e17;color:#fff}
+    @media(max-width:760px){.wrap.nav{flex-wrap:wrap;row-gap:8px;padding-top:12px}.switch{order:5;width:100%;margin:0 0 10px}.switch a{flex:1}.nav-links{top:100%}section[id]{scroll-margin-top:128px}}
   </style>
   <link rel="icon" type="image/png" href="favicon.png">
 </head>
@@ -202,7 +208,7 @@
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="#" aria-label="sirk.cloud, strona główna"><span class="logo"><img src="RGB_Sirk%20Cloud_Horizontal_White_www.png" alt="Sirk.Cloud"></span></a>
-      <nav class="switch" aria-label="Obszar działalności"><a href="index.html" aria-current="page">IT</a><a href="print/print.html">Print</a></nav>
+      <nav class="switch" aria-label="Obszar działalności"><a href="index.html" aria-current="page">IT</a><a href="print.html">Druk 3D</a></nav>
       <nav class="nav-links" id="navLinks" aria-label="Główna nawigacja">
         <a href="#zakres">Zakres współpracy</a>
         <a href="#podejscie">Jak pracujemy</a>
@@ -384,7 +390,7 @@
       <a class="brand" href="#" aria-label="sirk.cloud, strona główna"><span class="logo"><img src="RGB_Sirk%20Cloud_Horizontal_White_www.png" alt="Sirk.Cloud"></span></a>
       <div class="footer-note">© <span id="year"></span> sirk.cloud. Wszelkie prawa zastrzeżone.</div>
       <div class="footer-links">
-        <a href="print/print.html">SIRK Print: druk 3D</a>
+        <a href="print.html">SIRK Print: druk 3D</a>
         <a href="mailto:kjankowski@sirk.cloud">Kontakt</a>
         <a href="https://instagram.com/sirk.cloud" target="_blank" rel="noopener noreferrer">Instagram</a>
       </div>
